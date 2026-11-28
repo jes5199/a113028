@@ -1,0 +1,34 @@
+a113028-cert 1
+base 6
+value 152
+# generator: certgen.c (format v1), R cap 4096
+tree
+L
+U 2 3
+I 5
+I 4
+I 3
+U 2 3
+S
+U 2 3
+U 2 3
+I 5
+I 4
+I 3
+U 2 3
+I 2
+S
+R
+I 3
+I 2
+U 2 3
+S
+S
+I 4
+I 3
+U 2 3
+R
+B
+B
+B
+end
