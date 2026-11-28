@@ -136,7 +136,36 @@ static void go(int n, set_t In, set_t Out, int plen, const mpz_t Pval) {
         else { mpz_sub(c, Bm, r); mpz_sub_ui(c, c, 1); mpz_fdiv_q(c, c, L); mpz_add_ui(c, c, 1); }
         if (mpz_cmp_ui(c, cap) <= 0) {
             set_t rest = D & ~pset;
-            for (mpz_set(v, r); mpz_cmp(v, Bm) < 0; mpz_add(v, v, L)) {
+            if (mpz_sizeinbase(Bm, 2) <= 126 && mpz_sizeinbase(L, 2) <= 126) {
+                /* fixed-width fast path; same enumeration, same decisions */
+                typedef unsigned __int128 u128;
+                u128 Bm1 = 0, L1 = 0, r1 = 0;
+                mpz_export(&Bm1, NULL, -1, sizeof Bm1, 0, 0, Bm);
+                mpz_export(&L1, NULL, -1, sizeof L1, 0, 0, L);
+                mpz_export(&r1, NULL, -1, sizeof r1, 0, 0, r);
+                for (u128 v1 = r1; v1 < Bm1; v1 += L1) {
+                    r_work++;
+                    u128 t1 = v1;
+                    set_t seen = 0; int len = 0, bad = 0;
+                    while (t1) {
+                        unsigned dg = (unsigned)(t1 % (unsigned)B);
+                        t1 /= (unsigned)B;
+                        len++;
+                        if (dg == 0 || !(rest >> dg & 1) || (seen >> dg & 1)) { bad = 1; break; }
+                        seen |= (set_t)1 << dg;
+                    }
+                    if (bad || len != m || seen != rest) continue;
+                    mpz_import(v, 1, -1, sizeof v1, 0, 0, &v1);
+                    mpz_mul(t, Pval, Bm); mpz_add(t, t, v);
+                    if (mpz_cmp(t, W) > 0) {
+                        fprintf(stderr, "REFUTED: valid N > W found: ");
+                        mpz_out_str(stderr, 10, t); fputc('\n', stderr);
+                        exit(3);
+                    }
+                }
+                mpz_set(v, Bm); /* skip the GMP loop below */
+            } else mpz_set(v, r);
+            for (; mpz_cmp(v, Bm) < 0; mpz_add(v, v, L)) {
                 r_work++;
                 mpz_set(t, v);
                 set_t seen = 0; int len = 0, bad = 0;
