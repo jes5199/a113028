@@ -50,8 +50,10 @@ exactly one allowed rule, `L` (below).
 ## File encoding
 
 Plain ASCII text, one item per line, tokens separated by single spaces,
-`\n` line endings. Lines starting with `#` are comments and are ignored
-anywhere. Numbers are unsigned decimal, no leading zeros.
+`\n` line endings (the last line too). No blank lines, tabs, CR, or
+leading/trailing spaces. Lines starting with `#` are comments and are
+ignored anywhere **after the first line**; the first line of the file is
+the header. Numbers are unsigned decimal, no leading zeros.
 
     a113028-cert 1
     base <B>
@@ -95,7 +97,7 @@ nonzero, differs from the prefix digits, and is not in `Out`, so it is in
 |-------|-------------------------------|--------------------------------|
 | `E` | `|In \ set(p)| > m` or `|pool| < m` | `R` is empty (counting) |
 | `B` | `UB ≤ W`, where `UB` is the value of the digit string `p ++ (first m digits of pool)` | every `N ∈ R` is `≤ UB` (that string is the lex-max of all candidates and all have `n` digits) |
-| `U m₁ … m_j` | each `mᵢ` is **forced** (below); with `M = lcm(In ∪ set(p) ∪ {m₁,…,m_j})` and `G = gcd(M, B)`: no digit of `cand` is divisible by `G`, where `cand = pool` if `m ≥ 1` and `cand = {last digit of p}` if `m = 0` | `M | lcm(D) | N` and `G | B`, so `G` divides the units digit `N mod B`, which lies in `cand` |
+| `U μ₁ … μ_j` | each `μᵢ` is **forced** (below); with `M = lcm(In ∪ set(p) ∪ {μ₁,…,μ_j})` and `G = gcd(M, B)`: no digit of `cand` is divisible by `G`, where `cand = pool` if `m ≥ 1` and `cand = {last digit of p}` if `m = 0` | `M | lcm(D) | N` and `G | B`, so `G` divides the units digit `N mod B`, which lies in `cand` |
 | `S` | `D` determined; with `q = gcd(L, B−1)`: `sum(D) mod q ≠ 0` | `N ≡ sum of digits (mod B−1)`, and `q | B−1`, `q | L | N` |
 | `R` | `D` determined; see below | exact enumeration of all completions |
 
@@ -104,7 +106,9 @@ nonzero, differs from the prefix digits, and is not in `Out`, so it is in
 `pool` are not divisible by `μ` (so any `m`-subset of `pool` contains a
 multiple of `μ`). Either way `μ | lcm(D)` for every `N ∈ R`. The list may be
 empty. (The generator only ever cites prime powers dividing `B`, but the
-checker must accept any forced `μ`.)
+checker must accept any forced `μ ≥ 1`.) Note: in an empty region
+(`|pool| < m`) every `μ` is vacuously forced — sound, since the region is
+empty, and the generator closes such regions with `E` first anyway.
 
 **Residue leaf `R`.** Let `P` be the value of the prefix digits,
 `r = (−P·B^m) mod L`. Every `N ∈ R` is `P·B^m + v` with `0 ≤ v < B^m`,
@@ -112,7 +116,7 @@ checker must accept any forced `μ`.)
 each `v`: if `v`'s base-`B` digit string has length exactly `m` and is a
 permutation of `rest`, then it must hold that `P·B^m + v ≤ W` — otherwise
 the certificate is **rejected** (it would be exhibiting a larger valid
-number). Matches `≤ W` are fine; this is how the branch containing `W`
+number). Matches `≤ W` are fine (if `r ≥ B^m` there are zero candidates); this is how the branch containing `W`
 itself closes. `m = 0` is allowed (one candidate, `v = 0`, iff `L | P`).
 Resource bound: the checker rejects `R` when the candidate count
 `⌈(B^m − r)/L⌉` exceeds **65536**. (A resource bound, not a soundness

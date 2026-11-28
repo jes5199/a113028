@@ -1,0 +1,9 @@
+a113028-cert 1
+# MUST FAIL: no end line
+# expect: missing "end"
+base 3
+value 2
+tree
+L
+S
+B

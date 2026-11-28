@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: value must be positive
+# expect: value must be positive
+base 3
+value 0
+tree
+L
+S
+B
+end

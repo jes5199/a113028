@@ -1,0 +1,13 @@
+a113028-cert 1
+# MUST FAIL: I 2 under prefix [2]: 2 is not in pool
+# expect: precondition d in pool fails
+base 3
+value 2
+tree
+L
+P
+I 2
+B
+B
+B
+end

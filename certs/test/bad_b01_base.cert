@@ -1,0 +1,8 @@
+a113028-cert 1
+# MUST FAIL: base must be >= 2
+# expect: base must be >= 2
+base 1
+value 1
+tree
+L
+end

@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: CRLF line endings (spec says \n)
+# expect: byte 0x0d
+base 3
+value 2
+tree
+L
+S
+B
+end

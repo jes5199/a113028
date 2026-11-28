@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: S at n=3 in base 4: D={1,2,3}, q=gcd(6,3)=3, sum 6 is divisible by 3
+# expect: S: sum(D)=6 is divisible by q=3
+base 4
+value 54
+tree
+L
+S
+B
+B
+end

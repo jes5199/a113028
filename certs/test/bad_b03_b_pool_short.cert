@@ -1,0 +1,12 @@
+a113028-cert 1
+# MUST FAIL: B on Out{2} at n=2: |pool|=1 < m=2
+# expect: B: precondition |pool| >= m fails
+base 3
+value 2
+tree
+L
+I 2
+S
+B
+B
+end

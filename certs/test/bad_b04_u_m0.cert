@@ -1,0 +1,14 @@
+a113028-cert 1
+# MUST FAIL: m=0 U on prefix [2] in base 4: M=2, G=2, the units digit 2 is divisible by 2 (and 2 is valid)
+# expect: divides candidate units digit(s) [2]
+base 4
+value 54
+tree
+L
+R
+B
+P
+B
+U
+B
+end

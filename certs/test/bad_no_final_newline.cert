@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: last line not newline-terminated (truncation guard)
+# expect: not terminated
+base 3
+value 2
+tree
+L
+S
+B
+end

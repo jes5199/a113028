@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: W=30 is valid (132_4) but 54 is larger; the R leaf for n=3 enumerates 54 and must reject
+# expect: R: found valid N=54 > W=30
+base 4
+value 30
+tree
+L
+R
+B
+B
+end

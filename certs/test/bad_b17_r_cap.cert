@@ -1,0 +1,9 @@
+a113028-cert 1
+# MUST FAIL: R at n=16 in base 17: D={1..16}, L=720720, 17^16/L is about 6.7e13 candidates > 65536
+# expect: exceeds cap 65536
+base 17
+value 1
+tree
+L
+R
+end

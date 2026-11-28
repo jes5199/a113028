@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: L is only allowed at the root
+# expect: allowed only at the root
+base 3
+value 2
+tree
+L
+L
+B
+end

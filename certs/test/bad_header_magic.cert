@@ -1,0 +1,10 @@
+A113028-cert 1
+# MUST FAIL: wrong magic
+# expect: line 1 must be exactly
+base 3
+value 2
+tree
+L
+S
+B
+end

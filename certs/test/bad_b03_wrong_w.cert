@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: W=1 is valid in base 3 but not maximal (2 is valid); the n=1 leaf has UB=2 > 1, and no tree can close it
+# expect: B: UB=2 > W=1
+base 3
+value 1
+tree
+L
+S
+B
+end

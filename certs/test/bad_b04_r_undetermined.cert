@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: R at n=2 in base 4: D not determined
+# expect: R: precondition D determined fails
+base 4
+value 54
+tree
+L
+R
+R
+B
+end

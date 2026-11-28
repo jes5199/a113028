@@ -1,0 +1,9 @@
+a113028-cert 1
+# MUST FAIL: root L in base 3 has 2 children; only one is given
+# expect: still expected
+base 3
+value 2
+tree
+L
+S
+end

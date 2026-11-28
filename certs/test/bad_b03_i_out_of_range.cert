@@ -1,0 +1,12 @@
+a113028-cert 1
+# MUST FAIL: I 3 in base 3: 3 is not a digit, so not in pool
+# expect: precondition d in pool fails
+base 3
+value 2
+tree
+L
+I 3
+B
+B
+B
+end

@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: trailing space after a token
+# expect: single spaces
+base 3
+value 2
+tree
+L
+S 
+B
+end

@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: a third node follows a complete tree
+# expect: extra node
+base 3
+value 2
+tree
+L
+S
+B
+B
+end

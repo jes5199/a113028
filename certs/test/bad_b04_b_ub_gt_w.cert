@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: B leaf at n=3 has UB=321_4=57 > W=54
+# expect: B: UB=57 > W=54
+base 4
+value 54
+tree
+L
+B
+B
+B
+end

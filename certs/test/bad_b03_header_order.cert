@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: value before base
+# expect: expected "base <B>"
+value 2
+base 3
+tree
+L
+S
+B
+end

@@ -1,0 +1,13 @@
+a113028-cert 1
+# base 2 via I and a zero-child P (empty pool, m=1).
+base 2
+value 1
+tree
+L
+# n=1
+I 1
+# In{1}: UB=1 <= 1
+B
+# Out{1}: pool empty, m=1 -> P has zero children
+P
+end

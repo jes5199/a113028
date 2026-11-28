@@ -1,0 +1,11 @@
+a113028-cert 1
+# base 3: W=2.
+base 3
+value 2
+tree
+L
+# n=2: D={1,2} (pool=m), L=2, q=gcd(2,2)=2, sum 3 odd
+S
+# n=1: UB=2
+B
+end

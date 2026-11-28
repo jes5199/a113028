@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: X is not a rule token
+# expect: unknown rule token 'X'
+base 3
+value 2
+tree
+L
+S
+X
+end

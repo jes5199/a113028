@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: E at n=2 in base 3: |In\p|=0 <= m and |pool|=2 >= m
+# expect: E: region not empty
+base 3
+value 2
+tree
+L
+E
+B
+end

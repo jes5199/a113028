@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: rule tokens are case-sensitive; b is unknown
+# expect: unknown rule token 'b'
+base 3
+value 2
+tree
+L
+S
+b
+end

@@ -1,0 +1,29 @@
+a113028-cert 1
+# base 4, W=54, exercising I, P, E, U, R with a nonempty prefix.
+base 4
+value 54
+tree
+L
+# n=3
+I 3
+#   In{3}: split on the top digit
+P
+#     p=[3]: m=2 pool=[2,1] D={1,2,3}; P=3,L=6,r=(-48)%6=0; v=0,6,12; 6=12_4 -> 54 <= 54
+R
+#     p=[2]: UB=231_4=45
+B
+#     p=[1]: UB=132_4=30
+B
+#   Out{3}: pool=[2,1] < m=3
+E
+# n=2
+P
+#   p=[3]: UB=32_4=14
+B
+#   p=[2]: U 2 (2 | 2 in p), M=2, G=2, cand=[3,1] all odd
+U 2
+#   p=[1]: UB=13_4=7
+B
+# n=1: UB=3
+B
+end

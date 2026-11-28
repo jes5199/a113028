@@ -1,0 +1,9 @@
+a113028-cert 1
+# base 2: W=1. Root L has one child, n=1; its UB is the digit 1 <= 1.
+base 2
+value 1
+tree
+L
+# n=1: pool=[1], m=1, UB=1
+B
+end

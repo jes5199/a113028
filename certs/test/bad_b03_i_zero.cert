@@ -1,0 +1,12 @@
+a113028-cert 1
+# MUST FAIL: I 0: 0 is never in pool
+# expect: precondition d in pool fails
+base 3
+value 2
+tree
+L
+I 0
+B
+B
+B
+end

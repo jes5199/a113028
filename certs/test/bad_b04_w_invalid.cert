@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: W=55=313_4 repeats the digit 3, so W is not valid
+# expect: is not valid in base 4
+base 4
+value 55
+tree
+L
+R
+B
+B
+end

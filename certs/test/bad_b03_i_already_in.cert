@@ -1,0 +1,14 @@
+a113028-cert 1
+# MUST FAIL: I 2 inside In{2}: precondition d not in In
+# expect: precondition d not in In fails
+base 3
+value 2
+tree
+L
+I 2
+I 2
+S
+S
+B
+B
+end

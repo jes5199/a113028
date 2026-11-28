@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: value 02 has a leading zero
+# expect: leading zeros
+base 3
+value 02
+tree
+L
+S
+B
+end

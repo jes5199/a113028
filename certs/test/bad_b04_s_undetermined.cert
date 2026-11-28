@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: S at n=2 in base 4: In and prefix empty, |pool|=3 != m=2, so D is not determined
+# expect: S: precondition D determined fails
+base 4
+value 54
+tree
+L
+R
+S
+B
+end

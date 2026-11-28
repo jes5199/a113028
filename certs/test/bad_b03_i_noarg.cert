@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: I needs exactly one argument
+# expect: exactly one argument
+base 3
+value 2
+tree
+L
+I
+S
+B
+end

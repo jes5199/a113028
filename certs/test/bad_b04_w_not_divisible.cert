@@ -1,0 +1,11 @@
+a113028-cert 1
+# MUST FAIL: W=57=321_4: distinct nonzero digits but 2 does not divide 57
+# expect: is not valid in base 4
+base 4
+value 57
+tree
+L
+R
+B
+B
+end

@@ -1,0 +1,8 @@
+a113028-cert 1
+# MUST FAIL: root must be L
+# expect: root must use rule L
+base 3
+value 2
+tree
+B
+end

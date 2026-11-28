@@ -1,0 +1,10 @@
+# expect: line 1 must be exactly
+# MUST FAIL: strict reading: physical line 1 must be the header, not a comment
+a113028-cert 1
+base 3
+value 2
+tree
+L
+S
+B
+end

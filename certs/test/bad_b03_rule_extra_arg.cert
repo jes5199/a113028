@@ -1,0 +1,10 @@
+a113028-cert 1
+# MUST FAIL: B takes no arguments
+# expect: rule B takes no arguments
+base 3
+value 2
+tree
+L
+S
+B 1
+end

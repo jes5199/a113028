@@ -1,0 +1,13 @@
+a113028-cert 1
+# base 4: W=54 = 312_4.
+base 4
+value 54
+tree
+L
+# n=3: D={1,2,3}, L=6, r=0, v=0,6,..,60 (11 cands); perms div by 6: 30, 54 (both <= 54)
+R
+# n=2: UB=32_4=14
+B
+# n=1: UB=3
+B
+end

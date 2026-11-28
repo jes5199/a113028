@@ -1,0 +1,10 @@
+a113028-cert 2
+# MUST FAIL: wrong format version
+# expect: line 1 must be exactly
+base 3
+value 2
+tree
+L
+S
+B
+end

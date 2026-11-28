@@ -34,3 +34,4 @@ gmon.out
 /longrun*.txt
 /scorecard_rerun.txt
 /v1[0-9]_*.txt
+/certgen

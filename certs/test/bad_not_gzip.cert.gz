@@ -1,0 +1,2 @@
+# MUST FAIL: named .gz but is not gzip data
+# expect: cannot read
