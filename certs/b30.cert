@@ -1,0 +1,13363 @@
+a113028-cert 1
+base 30
+value 9403123287053212444852754413479696
+# generator: certgen.c (format v1), R cap 4096
+tree
+L
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 29
+I 28
+I 27
+I 26
+I 25
+U 2 3 5
+I 24
+I 23
+I 22
+I 21
+I 20
+U 2 3 5
+I 19
+I 18
+I 17
+I 16
+I 15
+U 2 3 5
+I 14
+I 13
+I 12
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 29
+I 28
+I 27
+I 26
+I 25
+U 2 3 5
+I 24
+I 23
+I 22
+I 21
+I 20
+U 2 3 5
+I 19
+I 18
+I 17
+I 16
+I 15
+U 2 3 5
+I 14
+I 13
+I 12
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+I 4
+I 3
+I 2
+S
+S
+S
+S
+I 5
+U 2 3 5
+S
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+P
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+R
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+P
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+P
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+R
+U 2 3
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+R
+R
+R
+R
+U 2 3
+R
+R
+P
+R
+R
+R
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 12
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 13
+I 12
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 15
+U 2 3 5
+I 14
+I 13
+I 12
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+I 16
+I 15
+U 2 3 5
+I 14
+I 13
+I 12
+I 11
+I 10
+U 2 3 5
+I 9
+I 8
+I 7
+I 6
+I 5
+U 2 3 5
+S
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+U 2 3 5
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+end
