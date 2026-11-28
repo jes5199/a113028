@@ -52,3 +52,8 @@ safe for Lean kernel memory per declaration.
 |-------|-----------|----------------|
 | 2–42 | PASS | PASS (identical line) |
 | 43–46 | PASS | not yet run (more than 1.5×10⁹ candidates), backfill pending |
+| 47 | PASS | PASS (identical line; 5240 s) |
+
+`certgen` gained a 128-bit fast path for R at commit `1c19003`. Regenerating
+b02–b47 with the new binary gives byte-identical certificates, all 46 of them,
+so the change affects only speed and never the content of a certificate.
