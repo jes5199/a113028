@@ -1,8 +1,9 @@
 # A113028 maximality certificates — format v1 (DRAFT for Lean-side review)
 
-**Status:** draft, 2026-11-28. Owner of the format: the C/generator side.
-The Lean side reviews it before certificates are emitted at scale. Any change
-after review bumps the version number on the first line of every certificate.
+**Status:** **v1 FROZEN** 2026-11-28, after the Lean-side review (swarm, Claude and
+Codex independently: every rule sound). Owner of the format: the C/generator
+side. Any semantic change is a new version number on the first line of every
+certificate; v1 certificates stay valid v1 forever.
 
 ## What a certificate proves
 
@@ -44,6 +45,14 @@ stored in the file):
   whose top digits are `p`, and `rest = D \ set(p)` is the free multiset;
 - `L = lcm(D)` when `D` is determined.
 
+**Reachability invariants.** Every region reachable from the root by `L`/`I`/`P`
+satisfies: `|p| ≤ n`; the prefix digits are pairwise distinct, lie in
+`1..B−1`, and are not in `Out`; `In, Out ⊆ {1..B−1}`; `In ∩ Out = ∅`. (`L`
+starts from `(n, ∅, ∅, [])`; `I d` requires `d ∈ pool \ In`; `P` appends a pool
+digit and requires `m ≥ 1`.) The statements "`D` is determined" and "`R` is
+exactly the valid arrangements of `D` with prefix `p`" are made under these
+invariants.
+
 The **root** region is not of this shape; it is "all valid `N`" and has
 exactly one allowed rule, `L` (below).
 
@@ -75,7 +84,7 @@ the checker reads the decompressed text.
 
 ## Rules
 
-Seven rules. Three split, four close. An unknown rule token is a rejection.
+Eight rules: three split (`L`, `I`, `P`) and five close (`E`, `B`, `U`, `S`, `R`). An unknown rule token is a rejection.
 
 ### Splitting rules
 
@@ -106,7 +115,9 @@ nonzero, differs from the prefix digits, and is not in `Out`, so it is in
 `pool` are not divisible by `μ` (so any `m`-subset of `pool` contains a
 multiple of `μ`). Either way `μ | lcm(D)` for every `N ∈ R`. The list may be
 empty. (The generator only ever cites prime powers dividing `B`, but the
-checker must accept any forced `μ ≥ 1`.) Note: in an empty region
+checker must accept any forced `μ ≥ 1`.) Note: if `G = 1` the condition "no digit of `cand` is divisible by `G`" holds
+only when `cand` is empty, so `U` with `G = 1` closes only regions with an empty
+candidate set. Note: in an empty region
 (`|pool| < m`) every `μ` is vacuously forced — sound, since the region is
 empty, and the generator closes such regions with `E` first anyway.
 
@@ -117,10 +128,15 @@ each `v`: if `v`'s base-`B` digit string has length exactly `m` and is a
 permutation of `rest`, then it must hold that `P·B^m + v ≤ W` — otherwise
 the certificate is **rejected** (it would be exhibiting a larger valid
 number). Matches `≤ W` are fine (if `r ≥ B^m` there are zero candidates); this is how the branch containing `W`
-itself closes. `m = 0` is allowed (one candidate, `v = 0`, iff `L | P`).
+itself closes. `m = 0` is allowed: then `rest = ∅`, `B^m = 1`, and the only possible
+candidate is `v = 0` (with the empty digit string), present iff `L | P`; it
+matches, and `P ≤ W` must hold.
 Resource bound: the checker rejects `R` when the candidate count
 `⌈(B^m − r)/L⌉` exceeds **65536**. (A resource bound, not a soundness
 condition — it keeps per-leaf cost predictable for the Lean checker.)
+**Every committed certificate is generated with cap 4096** (the generator's
+`cap` argument; the header comment records it), so a Lean checker may
+enforce 4096. That is the measured kernel-memory-safe size per declaration.
 
 ### Per-node preconditions (all rules)
 
