@@ -3,14 +3,24 @@
 # certificate per base, smallest first. Stops at the first base that fails
 # any step (generation, a check, commit, push).
 #
+# The certificate is streamed through gzip as it is generated, so a large
+# tree never sits on disk uncompressed. If the decompressed text is at most
+# 20 MB it is stored as plain certs/bNN.cert, otherwise as certs/bNN.cert.gz.
+#
 # Gate: the C checker (certcheck_c) must PASS every certificate. The Python
 # checker also runs when the certificate's R-candidate work is at most
-# PY_MAX (default 1.5e9, about 75 min of Python); when both run, their PASS
-# lines must be byte-identical. The commit message records which checkers
-# ran. A certificate that fails any check is deleted and never committed.
-set -u
+# PY_MAX (default 1.5e9); when both run, their PASS lines must be
+# byte-identical. The commit message records which checkers ran. A
+# certificate that fails any check is deleted and never committed.
+#
+# DRY=1 runs everything except git (for testing; output files are left in certs/).
+#
+# Every heavy step runs in its own cgroup scope at CPUWeight=10 and
+# MemoryMax=4G (nice alone does nothing across cgroup-v2 scopes on this box).
+set -u -o pipefail
 cd "$(dirname "$0")/.."
 LO=$1; HI=$2; CAP=${3:-4096}; PY_MAX=${PY_MAX:-1500000000}
+RUN="systemd-run --user --scope --quiet -p CPUWeight=10 -p MemoryMax=4G nice -n 19"
 gcc -O2 -Wall -o certgen certgen.c -lgmp || exit 1
 gcc -O2 -Wall -o certcheck_c certcheck_c.c -lgmp || exit 1
 mkdir -p certs
@@ -18,33 +28,37 @@ for B in $(seq "$LO" "$HI"); do
   BB=$(printf %02d "$B")
   W=$(awk -v b="$B" '$1==b{print $2}' b113028.txt)
   [ -n "$W" ] || { echo "b$BB: no b-file value"; exit 1; }
-  f=certs/b$BB.cert
+  gz=certs/b$BB.cert.gz; gen_err=certs/.b$BB.gen
   t0=$(date +%s)
-  ( ulimit -v 4000000; nice -n 19 ./certgen "$B" "$W" "$CAP" > "$f" 2> "certs/.b$BB.gen" ) \
-    || { echo "b$BB: generator failed: $(cat certs/.b$BB.gen)"; rm -f "$f" "certs/.b$BB.gen"; exit 1; }
+  $RUN bash -c "set -o pipefail; ./certgen '$B' '$W' '$CAP' 2> '$gen_err' | gzip -1 > '$gz'" \
+    || { echo "b$BB: generator failed: $(cat "$gen_err")"; rm -f "$gz" "$gen_err"; exit 1; }
   t1=$(date +%s)
-  gen=$(cat "certs/.b$BB.gen"); rm -f "certs/.b$BB.gen"
+  gen=$(cat "$gen_err"); rm -f "$gen_err"
   rwork=$(echo "$gen" | sed -n 's/.*r_work=\([0-9]*\).*/\1/p')
-  cchk=$( ( ulimit -v 4000000; nice -n 19 ./certcheck_c "$f" ) 2>&1 ) \
-    || { echo "b$BB: C CHECK FAILED: $cchk"; rm -f "$f"; exit 1; }
-  echo "$cchk" | grep -q '^PASS' || { echo "b$BB: C checker exited 0 without PASS"; rm -f "$f"; exit 1; }
+  cchk=$($RUN bash -c "set -o pipefail; zcat '$gz' | ./certcheck_c -" 2>&1) \
+    || { echo "b$BB: C CHECK FAILED: $cchk"; rm -f "$gz"; exit 1; }
+  echo "$cchk" | grep -q '^PASS' || { echo "b$BB: C checker exited 0 without PASS"; rm -f "$gz"; exit 1; }
   t2=$(date +%s)
   checkers="C ($((t2-t1))s)"
   if [ "${rwork:-0}" -le "$PY_MAX" ]; then
-    pchk=$( ( ulimit -v 4000000; nice -n 19 python3 scripts/certcheck.py "$f" ) 2>&1 ) \
-      || { echo "b$BB: PYTHON CHECK FAILED: $pchk"; rm -f "$f"; exit 1; }
-    [ "$pchk" = "$cchk" ] || { echo "b$BB: checkers disagree: C=[$cchk] PY=[$pchk]"; rm -f "$f"; exit 1; }
+    pchk=$($RUN python3 scripts/certcheck.py "$gz" 2>&1) \
+      || { echo "b$BB: PYTHON CHECK FAILED: $pchk"; rm -f "$gz"; exit 1; }
+    [ "$pchk" = "$cchk" ] || { echo "b$BB: checkers disagree: C=[$cchk] PY=[$pchk]"; rm -f "$gz"; exit 1; }
     t3=$(date +%s)
     checkers="$checkers + Python ($((t3-t2))s), PASS lines identical"
   else
     checkers="$checkers only (Python skipped: r_work $rwork > $PY_MAX)"
   fi
-  sz=$(stat -c %s "$f")
-  if [ "$sz" -gt 20000000 ]; then
-    gzip -9 -f "$f"; f=$f.gz
-    g=$(zcat "$f" | ./certcheck_c - ) || { echo "b$BB: gz recheck failed"; exit 1; }
-    [ "${g#PASS}" != "$g" ] || { echo "b$BB: gz recheck no PASS"; exit 1; }
+  f=$gz
+  raw=$(zcat "$gz" | wc -c)
+  if [ "$raw" -le 20000000 ]; then
+    zcat "$gz" > "certs/b$BB.cert" && rm -f "$gz"; f=certs/b$BB.cert
+    g=$(./certcheck_c "$f") || { echo "b$BB: plain recheck failed"; exit 1; }
+    [ "$g" = "$cchk" ] || { echo "b$BB: plain recheck differs"; exit 1; }
+  else
+    gzip -t "$gz" || { echo "b$BB: gzip integrity failed"; exit 1; }
   fi
+  if [ -n "${DRY:-}" ]; then echo "b$BB DRY $f $checkers | $cchk"; continue; fi
   git add "$f"
   git commit -q -m "certs: a($B) maximality certificate (format v1)
 
