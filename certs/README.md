@@ -51,9 +51,14 @@ safe for Lean kernel memory per declaration.
 | bases | C checker | Python checker |
 |-------|-----------|----------------|
 | 2–42 | PASS | PASS (identical line) |
-| 43–46 | PASS | not yet run (more than 1.5×10⁹ candidates), backfill pending |
+| 43–46 | PASS | PASS (identical line; backfilled outside the climb, 2.3–13.6 h each) |
 | 47 | PASS | PASS (identical line; 5240 s) |
 | 48 | PASS (570 s) | not run (6.4×10¹⁰ candidates, about 70 h in Python) |
+| 49–58 | PASS (each commit message has the time) | not run (10¹⁰–10¹² candidates each) |
+
+From b52 on, certificates larger than 20 MB uncompressed are stored at
+`gzip -9`. The climb keeps the recompressed file only if its decompressed
+sha256 equals that of the stream the checkers passed.
 
 `certgen` gained a 128-bit fast path for R at commit `1c19003`. Regenerating
 b02–b47 with the new binary gives byte-identical certificates, all 46 of them,
